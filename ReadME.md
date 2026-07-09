@@ -156,3 +156,4 @@ If you’d like to help improve the project:
 ## License
 
 This project is licensed under the MIT License. See the `LICENSE` file for details. (Note: If no `LICENSE` file exists, you may need to add one or clarify the licensing terms with the project owner.)
+Adding this line from the CLI to test modification
