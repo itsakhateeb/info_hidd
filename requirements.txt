@@ -1,0 +1,8 @@
+Flask
+Pillow
+numpy
+scipy
+PyWavelets
+scikit-image
+opencv-python-headless
+pytest
